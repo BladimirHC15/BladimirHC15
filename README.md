@@ -9,9 +9,9 @@
 
 - 👯 Colaborando en el proyecto [CIATEJ](https://ciatej.mx/)
 
-- 🔭 Plantilla de negocio [haromultimedia](https://haromultimedia.netlify.app/)
+- 🔭 Plantilla de negocio [example](https://haromultimedia.netlify.app/)
 
-- ⚙️ Desarrollando App Web para reservas fotográficas. (https://github.com/BladimirHC15/haromultimedia).
+- ⚙️ Desarrollando App Web para reservas fotográficas. [haromultimedia](https://github.com/BladimirHC15/haromultimedia).
 
 - 💬 Ask me about **React, HTML, JS**
 
